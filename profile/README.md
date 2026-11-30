@@ -37,6 +37,7 @@ The [Kelcode Development blog](https://kelcode.co.uk/) documents the thinking, e
 
 ## Tools and resources
 
+- [**Experiments Hub**](https://experiments.kelcode.co.uk/) · Explore AI-built applications, games and simulations, the prompts behind them and the lessons learnt from deploying them
 - [**vRAM Calculator**](https://vram-calc.kelcode.co.uk/) · Explore GPU memory requirements for AI workloads
 - [**Benchmarks**](https://benchmarks.kelcode.co.uk/) · Explore AI model and inference benchmark results
 
