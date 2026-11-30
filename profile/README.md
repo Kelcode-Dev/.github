@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://kelcode.co.uk/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kelcode-Dev/.github/main/profile/assets/kelcode-logo-dm.webp">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kelcode-Dev/.github/main/profile/assets/kelcode-logo-lm.webp">
-      <img alt="Kelcode Development" src="https://raw.githubusercontent.com/Kelcode-Dev/.github/main/profile/assets/kelcode-logo-lm.webp" width="450">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kelcode-Dev/.github/main/profile/assets/kelcode-logo-dm.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kelcode-Dev/.github/main/profile/assets/kelcode-logo-lm.png">
+      <img alt="Kelcode Development" src="https://raw.githubusercontent.com/Kelcode-Dev/.github/main/profile/assets/kelcode-logo-lm.png" width="450">
     </picture>
   </a>
 </p>
