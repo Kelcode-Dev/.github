@@ -26,6 +26,17 @@ From cloud-native applications and self-hosted infrastructure to local AI and de
 | [Bob's Kubernetes Journey](https://github.com/Kelcode-Dev/bobs-kubernetes-journey) | Practical examples accompanying the DevOps series, covering containers, Kubernetes, Helm and security |
 | [Printables](https://github.com/Kelcode-Dev/printables) | Parametric 3D designs using OpenSCAD, applying software engineering principles to physical projects |
 
+## Developer SDKs
+
+[Tooley](https://tooley.work/) provides deterministic file, document, image and data processing through a commercial API. Its [official SDKs](https://github.com/Kelcode-Dev/tooley-sdks) are open source under the Apache 2.0 licence.
+
+| SDK | Package |
+| --- | --- |
+| [JavaScript / TypeScript](https://github.com/Kelcode-Dev/tooley-sdks/tree/main/packages/js) | [`@kelcode/tooley` on npm](https://www.npmjs.com/package/@kelcode/tooley) |
+| [Python](https://github.com/Kelcode-Dev/tooley-sdks/tree/main/packages/python) | [`kelcode-tooley` on PyPI](https://pypi.org/project/kelcode-tooley/) |
+
+[API documentation](https://tooley.work/docs/api) · [SDK repository](https://github.com/Kelcode-Dev/tooley-sdks)
+
 ## Learn along the way
 
 The [Kelcode Development blog](https://kelcode.co.uk/) documents the thinking, experiments and engineering behind the projects.
