@@ -34,6 +34,7 @@ From cloud-native applications and self-hosted infrastructure to local AI and de
 | --- | --- | --- |
 | [JavaScript / TypeScript](https://github.com/Kelcode-Dev/tooley-sdks/tree/main/packages/js) | [`@kelcode/tooley` on npm](https://www.npmjs.com/package/@kelcode/tooley) | [![npm version](https://img.shields.io/npm/v/%40kelcode%2Ftooley?logo=npm)](https://www.npmjs.com/package/@kelcode/tooley) |
 | [Python](https://github.com/Kelcode-Dev/tooley-sdks/tree/main/packages/python) | [`kelcode-tooley` on PyPI](https://pypi.org/project/kelcode-tooley/) | [![PyPI version](https://img.shields.io/pypi/v/kelcode-tooley?logo=pypi)](https://pypi.org/project/kelcode-tooley/) |
+| [PHP](https://github.com/Kelcode-Dev/tooley-sdks/tree/main/packages/php) | [`kelcode/tooley` on Packagist](https://packagist.org/packages/kelcode/tooley) | [![Packagist version](https://img.shields.io/packagist/v/kelcode/tooley?logo=packagist)](https://packagist.org/packages/kelcode/tooley) |
 
 [API documentation](https://tooley.work/docs/api) · [SDK repository](https://github.com/Kelcode-Dev/tooley-sdks)
 
